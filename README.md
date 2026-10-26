@@ -1,4 +1,8 @@
 <p align="center">
+ <img src="https://github.com/KilianKegel/pictures/blob/master/toroLOGO.png"  width="350" height="350">
+</p>
+
+<p align="center">
  <img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="100" height="100"><img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="100" height="100">
 </p>
 
