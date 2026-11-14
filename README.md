@@ -6,24 +6,27 @@
  <img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="100" height="100"><img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="100" height="100">
 </p>
 
-<p align="center">
- 
-|Acronym| pronunciation<br>IPA|Meaning|
-|-|-|-|
-|**ACPI**| A-C-P-I<br>`/ˌeɪ.si.pi.ˈaɪ/`|[Advanced Configuration and Power Interface](https://en.wikipedia.org/wiki/ACPI)<br>[ACPI specification](https://uefi.org/sites/default/files/resources/ACPI_Spec_6.6.pdf)|
-|**ACPICA**| A-C-P-I-C-A<br>`/ˌeɪ.si.pi.ˈaɪ.siˌeɪ/`|[Advanced Configuration and Power Interface Component Architecture](https://www.intel.com/content/www/us/en/developer/topic-technology/open/acpica/overview.html)|
-|**UEFI**        |U-E-F-I<br>`/ˈjuːɪfaɪ/`|[Unified Extensible Firmware Interface](https://en.wikipedia.org/wiki/UEFI)<br>[UEFI Specification](https://uefi.org/sites/default/files/resources/UEFI_Spec_Final_2.11.pdf)|
-|**UEFI Shell**  |U-E-F-I Shell<br>`/ˈjuːɪfaɪ ʃɛl/`|[Unified Extensible Firmware Interface command line interpreter](https://en.wikipedia.org/wiki/UEFI#SHELL)|
-|**CdePkg**  |C-D-E-Package<br>`/siː-diː-iː ˈpækɪʤ/`|[C Development Environment Package](https://github.com/KilianKegel/CdePkg)|
-|**CdeLib**  |C-D-E-Lib<br>`/siː-diː-iː lɪb/`|[C Development Environment Library](https://github.com/KilianKegel/CdePkg)|
-|**CdeServices**  |C-D-E Services<br>`/siː-diː-iː ˈsɜrvəsəz/`|[C Development Environment Services](https://github.com/KilianKegel/CdePkg?tab=readme-ov-file#implementation)|
-|**toro C Library**|`/ˈtɔroʊ siː ˈlaɪ.brɛr.i/`| toro C library|
+# **This project needs followers and stars to get attention from other developers and to get more support for further development**
 
-</p> 
+### Contents
+* [About](#about)
+    * [Intellectual Property Notice](#intellectual-property-notice)
+    * [License notice [**toro C Library** *binary*]](#license-notice-toro-c-library-binary)
+    * [License notice [**toro C Library** *source code*]](#license-notice-toro-c-library-source-code)
+* [Latest NEWS](#latest-news)
+* [Flagship Projects based on [**toro C Library**]](#flagship-projects-based-on-toro-c-library)
+* [HOWTO: setup a UEFI-Development-PC](https://github.com/KilianKegel/Howto-setup-an-UEFI-Development-PC#howto-setup-a-uefi-development-pc)
+* [HOWTO: create a UEFI-Shell-Boot-Drive](https://github.com/MinnowWare/Howto-create-a-UEFI-Shell-Boot-Drive#howto-create-a-uefi-shell-boot-device)
+* [HOWTO: configure VS2026 to build .EFIexecutables](https://github.com/KilianKegel/Howto-configure-VS2022-to-build-.EFI-executables#howto-configure-vs2022-to-build-efi-executables)
+* [HOWTO: configure-DDK-and-WDK-for-Standard-C-usage](https://github.com/KilianKegel/Howto-configure-DDK-and-WDK-for-Standard-C-usage)
+    * [*obsolete:* Howto-setup-a-YOCTO-Development-PC](https://github.com/KilianKegel/Howto-setup-a-YOCTO-Development-PC)
+    * [git-for-gits (me)](https://github.com/KilianKegel/git-for-gits)
 
 # About
 **The content on this page is all about developing of <img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="20" height="20"> UEFI  applications
 and drivers using Microsoft <img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="20" height="20"> Visual Studio 2026 for x86 platforms.**
+
+The compiled **toro C Library** binaries are also compatible with [**LLVM/CLANG**](https://llvm.org/) and can be used to build UEFI applications and drivers with these compilers in <img src="https://en.wikipedia.org/wiki/File:Tux.svg"  width="30" height="30"> as well.
 
 ## Intellectual Property Notice
 **The [*toro C Library*](https://github.com/KilianKegel/toro-C-Library) introduced here is written by myself only independently of any other source code and without any other contribution.**<br>
@@ -119,14 +122,6 @@ That has reduced the programming effort dramatically and made algorithms very si
 |[**EDK2 Emulator**](https://github.com/KilianKegel/EDK2-EMU)|Get started with the original **TianoCore UEFI/BIOS Framework** in the Windows Emulator.<br><br>Understand UEFI software, configuration and build architecture from the ground up.<br><img src="https://github.com/KilianKegel/EDK2-EMU/blob/main/media/screenshot.png"  width="256" height="144"><br>|
 
 ## <img src="https://github.com/KilianKegel/pictures/blob/master/refresh-icon.png"  width="48" height="48">HOWTO
-| HOWTO|
-|--------------|
-|[**Howto setup a UEFI-Development-PC**](https://github.com/KilianKegel/Howto-setup-an-UEFI-Development-PC#howto-setup-a-uefi-development-pc)|
-|[**Howto create a UEFI-Shell-Boot-Drive**](https://github.com/MinnowWare/Howto-create-a-UEFI-Shell-Boot-Drive#howto-create-a-uefi-shell-boot-device)|
-|[**Howto configure VS2026 to build .EFIexecutables**](https://github.com/KilianKegel/Howto-configure-VS2022-to-build-.EFI-executables#howto-configure-vs2022-to-build-efi-executables)
-|[**Howto-configure-DDK-and-WDK-for-Standard-C-usage**](https://github.com/KilianKegel/Howto-configure-DDK-and-WDK-for-Standard-C-usage) |
-|[**[obsolete] Howto-setup-a-YOCTO-Development-PC**](https://github.com/KilianKegel/Howto-setup-a-YOCTO-Development-PC)|
-|[**git-for-gits**](https://github.com/KilianKegel/git-for-gits)|
 
 <!--
 ## Projects
@@ -151,6 +146,21 @@ That has reduced the programming effort dramatically and made algorithms very si
 [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=KilianKegel&repo=-obsolete-Howto-setup-a-YOCTO-Development-PC)](https://github.com/KilianKegel/-obsolete-Howto-setup-a-YOCTO-Development-PC)
 [![Repo name](https://github-readme-stats.vercel.app/api/pin/?username=KilianKegel&repo=papers-bugs-miscellaneous-...-#cdepkg-blog-at--uefi--tianocore)](https://github.com/KilianKegel/papers-bugs-miscellaneous-...-#cdepkg-blog-at--uefi--tianocore)
 -->
+<p align="center">
+ 
+|Acronym| pronunciation<br>IPA|Meaning|
+|-|-|-|
+|**ACPI**| A-C-P-I<br>`/ˌeɪ.si.pi.ˈaɪ/`|[Advanced Configuration and Power Interface](https://en.wikipedia.org/wiki/ACPI)<br>[ACPI specification](https://uefi.org/sites/default/files/resources/ACPI_Spec_6.6.pdf)|
+|**ACPICA**| A-C-P-I-C-A<br>`/ˌeɪ.si.pi.ˈaɪ.siˌeɪ/`|[Advanced Configuration and Power Interface Component Architecture](https://www.intel.com/content/www/us/en/developer/topic-technology/open/acpica/overview.html)|
+|**UEFI**        |U-E-F-I<br>`/ˈjuːɪfaɪ/`|[Unified Extensible Firmware Interface](https://en.wikipedia.org/wiki/UEFI)<br>[UEFI Specification](https://uefi.org/sites/default/files/resources/UEFI_Spec_Final_2.11.pdf)|
+|**UEFI Shell**  |U-E-F-I Shell<br>`/ˈjuːɪfaɪ ʃɛl/`|[Unified Extensible Firmware Interface command line interpreter](https://en.wikipedia.org/wiki/UEFI#SHELL)|
+|**CdePkg**  |C-D-E-Package<br>`/siː-diː-iː ˈpækɪʤ/`|[C Development Environment Package](https://github.com/KilianKegel/CdePkg)|
+|**CdeLib**  |C-D-E-Lib<br>`/siː-diː-iː lɪb/`|[C Development Environment Library](https://github.com/KilianKegel/CdePkg)|
+|**CdeServices**  |C-D-E Services<br>`/siː-diː-iː ˈsɜrvəsəz/`|[C Development Environment Services](https://github.com/KilianKegel/CdePkg?tab=readme-ov-file#implementation)|
+|**toro C Library**|`/ˈtɔroʊ siː ˈlaɪ.brɛr.i/`| toro C library|
+
+</p> 
+
 ### keywords
 <h6>ANSI C for UEFI, ISO C for UEFI, ANSI C UEFI, ISO C UEFI, Standard C for UEFI, UEFI LIBC, EFI LIBC, LIBC UEFI , LIBC EFI , UEFI application, UEFI driver, Visual Studio UEFI, Visual Studio 2022 UEFI, UEFI Standard C Library, Standard C Library UEFI,Standard LIBC UEFI, C LIB UEFI, C LIBRARY UEFI, UEFI C, C UEFI, UEFI C Library, LIBC UEFI, programming uefi, uefi programming,
  UEFI, programming efi, efi programming, uefi app, app uefi, efi app, app efi, <br>👺 SCLIBnot Standard C LIBrary neat odd thing
