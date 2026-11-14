@@ -121,8 +121,6 @@ That has reduced the programming effort dramatically and made algorithms very si
 |[**Visual-LIBXLSXWRITER-for-UEFI-Shell**](https://github.com/KilianKegel/Visual-LIBXLSXWRITER-for-UEFI-Shell)| Create XLSX tables in UEFI and Windows applications<br>[**libxlsxwriter**](https://github.com/jmcnamara/libxlsxwriter?tab=readme-ov-file#libxlsxwriter)-port to **Visual Studio**<br><img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="50" height="50"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg"  width="50" height="50"><br>Also for Windows.|
 |[**EDK2 Emulator**](https://github.com/KilianKegel/EDK2-EMU)|Get started with the original **TianoCore UEFI/BIOS Framework** in the Windows Emulator.<br><br>Understand UEFI software, configuration and build architecture from the ground up.<br><img src="https://github.com/KilianKegel/EDK2-EMU/blob/main/media/screenshot.png"  width="256" height="144"><br>|
 
-## <img src="https://github.com/KilianKegel/pictures/blob/master/refresh-icon.png"  width="48" height="48">HOWTO
-
 <!--
 ## Projects
 
