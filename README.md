@@ -26,7 +26,7 @@
 **The content on this page is all about developing of <img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="20" height="20"> UEFI  applications
 and drivers using Microsoft <img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="20" height="20"> Visual Studio 2026 for x86 platforms.**
 
-The compiled **toro C Library** binaries are also compatible with [**LLVM/CLANG**](https://llvm.org/) and can be used to build UEFI applications and drivers with these compilers in <img src="https://en.wikipedia.org/wiki/File:Tux.svg"  width="30" height="30"> as well.
+The compiled **toro C Library** binaries are also compatible with [**LLVM/CLANG**](https://llvm.org/) and can be used to build UEFI applications and drivers with these compilers in <img src="https://logos-world.net/wp-content/uploads/2020/09/Linux-Logo-1996-present.png"  width="100" height="80"> as well.
 
 ## Intellectual Property Notice
 **The [*toro C Library*](https://github.com/KilianKegel/toro-C-Library) introduced here is written by myself only independently of any other source code and without any other contribution.**<br>
