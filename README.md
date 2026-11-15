@@ -1,3 +1,4 @@
+<br>![Visitor](https://visitor-badge.laobi.icu/badge?page_id=KilianKegel.kiliankegel)
 # **This project needs followers and stars to get attention from other developers and to get more support for further development**
 <p align="center">
  <img src="https://github.com/KilianKegel/pictures/blob/master/toroLOGO.png"  width="350" height="350">
@@ -42,9 +43,6 @@ The **toro C Library** and all associated materials are original works authored 
     Copyright (c) 2017-2025, Kilian Kegel. All rights reserved.
     SPDX-License-Identifier: GNU General Public License v3.0
 ```
-
-<br>![Visitor](https://visitor-badge.laobi.icu/badge?page_id=KilianKegel.kiliankegel)
-
 
 # Latest NEWS
 
