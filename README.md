@@ -1,11 +1,14 @@
 <br>![Visitor](https://visitor-badge.laobi.icu/badge?page_id=KilianKegel.kiliankegel)
-# **This project needs followers and stars to get attention from other developers and to get more support for further development**
+
 <p align="center">
  <img src="https://github.com/KilianKegel/pictures/blob/master/toroLOGO.png"  width="350" height="350">
 </p>
 
 <p align="center">
- <img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="100" height="100"><img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="100" height="100">
+ <img src="https://visualstudio.microsoft.com/wp-content/uploads/2025/11/visual-studio-26-icon.webp"  width="100" height="100"><img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="100" height="100"><br>
+ <img src="https://em-content.zobj.net/source/microsoft-teams/400/ogre_1f479.png"  width="100" height="100"> SCLIBnot Standard C LIBrary neat odd thing <img src="https://em-content.zobj.net/source/microsoft-teams/400/ogre_1f479.png"  width="100" height="100"><br>
+ <img src="https://github.com/KilianKegel/pictures/blob/master/Windows11-logo.png"  width="100" height="100"><img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="100" height="100">   WEFI32 — double-UEFI — The Win32API for UEFI <img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="100" height="100"><img src="https://github.com/KilianKegel/pictures/blob/master/Windows11-logo.png"  width="100" height="100">
+
 </p>
 
 
