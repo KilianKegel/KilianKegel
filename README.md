@@ -159,6 +159,7 @@ That has reduced the programming effort dramatically and made algorithms very si
 
 ### keywords
 <h6>ANSI C for UEFI, ISO C for UEFI, ANSI C UEFI, ISO C UEFI, Standard C for UEFI, UEFI LIBC, EFI LIBC, LIBC UEFI , LIBC EFI , UEFI application, UEFI driver, Visual Studio UEFI, Visual Studio 2022 UEFI, UEFI Standard C Library, Standard C Library UEFI,Standard LIBC UEFI, C LIB UEFI, C LIBRARY UEFI, UEFI C, C UEFI, UEFI C Library, LIBC UEFI, programming uefi, uefi programming,
- UEFI, programming efi, efi programming, uefi app, app uefi, efi app, app efi, <br>👺 SCLIBnot Standard C LIBrary neat odd thing
+ UEFI, programming efi, efi programming, uefi app, app uefi, efi app, app efi, <br>👺 SCLIBnot Standard C LIBrary neat odd thing<br>
+ <img src="https://github.com/KilianKegel/pictures/blob/master/Windows11-logo.png"  width="25" height="25"><img src="https://github.com/KilianKegel/pictures/blob/master/uefi-logo.png"  width="25" height="25">   WEFI32 — double-UEFI — The Win32API for UEFI
 <br>
 <br>   
